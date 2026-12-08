@@ -7,6 +7,9 @@ I'm in the final year of a dual degree at Université Lumière Lyon 2 (Computer 
 Communication minor). I'm looking for a tech and business internship from late April 2027, then a master's from
 September 2027, full-time or in alternance.
 
+**My portfolio website is launching soon.** Until then, you can explore its code in
+[seif-portfolio](https://github.com/sbahgatt/seif-portfolio).
+
 ## Projects
 
 ### Ramses
@@ -21,7 +24,7 @@ Python, Telegram bot, SQLite, LLM API
 ### [Portfolio](https://github.com/sbahgatt/seif-portfolio)
 
 Four projects built in front of you in 3D, each with its case study, in English and French. Lighthouse 100 for
-performance and accessibility on phones.
+performance and accessibility on phones. The website is launching soon.
 
 TypeScript, three.js, GSAP, Vite
 
