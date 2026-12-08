@@ -1,7 +1,7 @@
 <img src="banner.png" alt="Seif Bahgat: websites, apps and AI agents, where technology meets business" width="100%">
 
-I design and build websites, apps and AI agents for brands, where technology meets business. Born in Alexandria,
-Egypt, and based in Lyon since 2024. I speak French, English, Arabic and Spanish.
+I design and build websites, apps and AI agents for brands, where technology meets business. I grew up in
+Cairo, Egypt, and I've lived in Lyon since 2024. I speak French, English, Arabic and Spanish.
 
 I'm in the final year of a dual degree at Université Lumière Lyon 2 (Computer Science major, Information &
 Communication minor). I'm looking for a tech and business internship from late April 2027, then a master's from
@@ -23,7 +23,7 @@ Python, Telegram bot, SQLite, LLM API
 
 ### [Portfolio](https://github.com/sbahgatt/seif-portfolio)
 
-Four projects built in front of you in 3D, each with its case study, in English and French. Lighthouse 100 for
+Three projects built in front of you in 3D, each with its case study, in English and French. Lighthouse 100 for
 performance and accessibility on phones. The website is launching soon.
 
 TypeScript, three.js, GSAP, Vite
