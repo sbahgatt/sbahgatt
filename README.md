@@ -8,6 +8,15 @@ I'm a Computer Science student in Lyon, I grew up in Cairo, and I speak English,
 the Copilot key on my laptop opens it, he listens straight away, and the same key sends him off. I'm still testing it, so
 the clip uses made-up data.
 
+<p align="center"><a href="https://github.com/sbahgatt/daftar-app"><picture><source media="(max-width: 600px)" srcset="assets/daftar-phone.webp"><img src="assets/daftar.webp" alt="Daftar, my private spending notebook. Home opens on a purple block with €17 to spend today, and a card for each category under it." width="100%"></picture></a>
+<a href="https://github.com/sbahgatt/daftar-app"><img src="assets/daftar-objects.webp" alt="Ten small 3D objects from Daftar's category cards: a basket, a plate with a fork, a tram, a shirt, a calendar, a drink, a dumbbell, an airliner, a box and a paper bag." width="100%"></a></p>
+
+**[Daftar](https://github.com/sbahgatt/daftar-app)** is my private spending notebook. It keeps a budget for each category
+and opens on what is left for today, on my iPhone and on my laptop. The 3D objects on the cards are modelled in Python in
+Blender. I made it for myself, on my own server, and nobody else uses it. The code is private, so
+[the repo](https://github.com/sbahgatt/daftar-app) shows what it does and how it works. Every number in the pictures
+comes from a made-up month.
+
 <p align="center"><picture><source media="(max-width: 600px)" srcset="assets/clients-phone.svg"><img src="assets/clients.svg" alt="Client websites, both launching soon. RVRS: smash burgers, coffee and music in Egypt. Meat &amp; Greet: butchery and charcoal grill in Jordan." width="100%"></picture>
 <a href="https://sbahgatt.github.io/tagemage-trainer/"><picture><source media="(max-width: 600px)" srcset="assets/tage-phone.svg"><img src="assets/tage.svg" alt="TAGE MAGE trainer: 900 questions for the French business school test. Free, and it works offline." width="100%"></picture></a>
 <picture><source media="(max-width: 600px)" srcset="assets/tools-phone.svg"><img src="assets/tools.svg" alt="What I work with: TypeScript, React, React Native, three.js, GSAP, Python, SQLite and Blender." width="100%"></picture>
