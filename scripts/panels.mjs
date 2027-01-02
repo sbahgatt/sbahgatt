@@ -106,9 +106,9 @@ function tools(phone) {
 function contact(phone) {
   const w = phone ? 800 : 1600, h = phone ? 620 : 420
   const css = `${IS}.n{animation:n 5s ease-in-out infinite}@keyframes n{50%{transform:translateX(14px)}}`
-  const lines = phone ? ['Hire me from', 'late April 2027.'] : ['Hire me from late April 2027.']
+  const lines = phone ? ['Hire me from', 'early April 2027.'] : ['Hire me from early April 2027.']
   const size = phone ? 126 : 138
-  return page(w, h, 'I am looking for a tech and business internship from late April 2027, ideally in Paris. Message me on LinkedIn.', css,
+  return page(w, h, 'I am looking for a tech and business internship from early April 2027, ideally in Paris. Message me on LinkedIn.', css,
     `<rect width="${w}" height="${h}" fill="#e2a33c"/><g font-family="IS,Georgia,serif" fill="#120a02">${lines.map((l, i) => `<text x="${phone ? 48 : 84}" y="${(phone ? 150 : 172) + i * size * 0.94}" font-size="${size}" letter-spacing="-.02em">${l}</text>`).join('')}
 ${(phone ? ['Tech and business internship,', 'ideally in Paris.'] : ['Tech and business internship, ideally in Paris.']).map((l, i) => `<text x="${phone ? 50 : 88}" y="${(phone ? 350 : 244) + i * 54}" font-size="50">${l}</text>`).join('')}</g>
 <g class="n"><rect x="${phone ? 48 : 84}" y="${h - 132}" width="${phone ? 560 : 540}" height="92" rx="46" fill="#120a02"/><text x="${phone ? 328 : 354}" y="${h - 70}" text-anchor="middle" font-family="IS,Georgia,serif" font-size="48" fill="#ffd98a">Message me on LinkedIn</text></g>`)
